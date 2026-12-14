@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Dynatrace Custom Metrics & Dashboards](https://dynatrace.com)**  
-
-  AI-powered enterprise observability platform featuring customizable interactive dashboards, DQL (Dynatrace Query Language) analytics, and unified topology-aware telemetry.
-
-
-
-- **[Grafana Cloud](https://grafana.com)**  
-
-  Fully managed observability stack uniting hosted Grafana dashboards, Prometheus/Mimir metrics, Loki logs, Tempo traces, and Pyroscope continuous profiles.
-
-
-
-- **[Datadog Dashboards & Custom Metrics](https://datadoghq.com)**  
-
-  Real-time cloud monitoring and custom telemetry visualization platform offering drag-and-drop Screenboards/Timeboards, SLO widgets, and unified APM/log correlation.
-
-
-
-- **[New Relic One Dashboards](https://newrelic.com)**  
-
-  Full-stack telemetry platform enabling engineers to build custom NRQL-powered dashboards, cross-account visualizations, and interactive workload views.
-
-
-
-- **[Honeycomb](https://honeycomb.io)**  
-
-  High-cardinality observability platform built for wide structured events, BubbleUp anomaly heatmaps, and collaborative telemetry investigation boards.
-
-
-
-- **[Chronosphere](https://chronosphere.io)**  
-
-  Cloud-native observability platform engineered for massive Prometheus/OpenTelemetry metric scale, cardinality control, and low-latency custom dashboards.
-
-
-
-- **[Splunk Observability Cloud & Enterprise](https://splunk.com)**  
-
-  Real-time streaming telemetry and enterprise analytics suite supporting custom SPL/SignalFlow dashboards, infrastructure monitoring, and incident alerting.
-
-
-
-- **[ServiceNow Cloud Observability (formerly Lightstep)](https://servicenow.com)**  
-
-  Distributed tracing and metric observability platform correlating custom telemetry dashboards directly with service dependencies and change intelligence.
-
-
-
-- **[Axiom](https://axiom.co)**  
-
-  Serverless event and telemetry analytics platform enabling fast APL (Axiom Processing Language) queries, live streaming dashboards, and petabyte-scale log/trace retention.
-
-
-
-- **[Elastic Cloud (Hosted Kibana)](https://elastic.co)**  
-
-  Managed Elasticsearch and Kibana service delivering customizable Lens visualizations, Canvas infographics, APM service maps, and custom telemetry dashboards.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[ServiceNow Cloud Observability (formerly Lightstep)](https://servicenow.com)** | Distributed tracing and metric observability platform correlating custom telemetry dashboards directly with service dependencies and change intelligence. | Starts ~$275/mo (low-tier usage estimates; enterprise quote-based by ATS & trace volume) | Trial access for logs: up to 1 GB/day per org, 3-day retention, shared query pool | ~$15B+ annualized subscription revenue (parent ServiceNow; Lightstep acquired for $512M) |
+| **[Datadog Dashboards & Custom Metrics](https://datadoghq.com)** | Real-time cloud monitoring and custom telemetry visualization platform offering drag-and-drop Screenboards/Timeboards, SLO widgets, and unified APM/log correlation. | $15/host/mo (Infrastructure Pro, billed annually; APM starts at $31–$36/host/mo) | Free forever: up to 5 hosts, 1-day metric retention (excludes APM, Logs, RUM) | ~$4.3B–$4.5B TTM revenue (~$63B market cap) |
+| **[Splunk Observability Cloud & Enterprise](https://splunk.com)** | Real-time streaming telemetry and enterprise analytics suite supporting custom SPL/SignalFlow dashboards, infrastructure monitoring, and incident alerting. | $15/host/mo (Infrastructure, billed annually; APM $55/host/mo; Full-Stack $75/host/mo) | Free forever Edition: up to 15 hosts; 14–60 day full-stack enterprise free trial | ~$4.0B+ ARR (acquired by Cisco for $28B) |
+| **[Dynatrace Custom Metrics & Dashboards](https://dynatrace.com)** | AI-powered enterprise observability platform featuring customizable interactive dashboards, DQL (Dynatrace Query Language) analytics, and unified topology-aware telemetry. | ~$7/host/mo (Foundation & Discovery); $29/host/mo (Infrastructure); $58/8 GiB host/mo (Full-Stack) | 15-day free trial (full platform access, time- and volume-bounded; no permanent free tier) | ~$2.0B+ ARR (NYSE: DT) |
+| **[Elastic Cloud (Hosted Kibana)](https://elastic.co)** | Managed Elasticsearch and Kibana service delivering customizable Lens visualizations, Canvas infographics, APM service maps, and custom telemetry dashboards. | ~$99/mo (Standard hosted tier; Gold ~$114/mo; Platinum ~$131/mo) | 14-day free trial (8 GB RAM, 240 GB storage across 2 AZs, up to 3 Serverless projects) | ~$1.74B FY26 revenue (~$8.1B–$8.8B market cap) |
+| **[New Relic One Dashboards](https://newrelic.com)** | Full-stack telemetry platform enabling engineers to build custom NRQL-powered dashboards, cross-account visualizations, and interactive workload views. | $10/mo first full user ($99/mo additional full users; $0.40/GB data overage) | Free forever: 100 GB/mo data ingest, 1 Full Platform User, unlimited Basic Users, 8-day retention, 500 synthetic checks/mo | ~$850M+ annual revenue ($6.5B private equity buyout) |
+| **[Grafana Cloud](https://grafana.com)** | Fully managed observability stack uniting hosted Grafana dashboards, Prometheus/Mimir metrics, Loki logs, Tempo traces, and Pyroscope continuous profiles. | $19/mo platform base fee (Pro tier) + pay-as-you-go usage | Free forever: 10k active metric series, 50 GB logs/mo, 50 GB traces/mo, 3 users, 14-day retention, 1 stack | ~$600M+ ARR (~$9B valuation) |
+| **[Chronosphere](https://chronosphere.io)** | Cloud-native observability platform engineered for massive Prometheus/OpenTelemetry metric scale, cardinality control, and low-latency custom dashboards. | Enterprise quote-based by persisted writes (DPPS); no public self-serve tier | Free PoC/pilot with production data (no public self-serve free tier or trial) | ~$160M ARR (acquired by Palo Alto Networks for $3.4B) |
+| **[Honeycomb](https://honeycomb.io)** | High-cardinality observability platform built for wide structured events, BubbleUp anomaly heatmaps, and collaborative telemetry investigation boards. | $150/mo (Pro tier: 50M events & 250M time-series data points/mo) | Free forever: 20M events/mo, 100M time-series data points/mo, unlimited seats & queries, 60-day retention | ~$27M–$43.6M est. ARR (~$480M last publicized valuation) |
+| **[Axiom](https://axiom.co)** | Serverless event and telemetry analytics platform enabling fast APL (Axiom Processing Language) queries, live streaming dashboards, and petabyte-scale log/trace retention. | $25/mo (Axiom Cloud base fee; includes 1 TB ingest, 100 GB-hrs query, 100 GB storage) | Free forever Personal Plan: 500 GB/mo ingest, 10 GB-hrs query, 25 GB storage, 30-day retention, 3 datasets, 1 user | ~$10M–$25M est. ARR ($41.4M total funding) |
 
 
 
